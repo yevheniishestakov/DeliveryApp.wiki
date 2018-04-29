@@ -1,4 +1,4 @@
-## DeliveryApp is an application which helps determine the optimal path from current device location towards the destination through given waypoints, which is handyfor couriers. According to the requirements user(courier) must be able to scan QR code which will contain a name of the package and the coordinates of the place it should be delivered to. That information is encoded into QR code in the following format:
+DeliveryApp is an application which helps determine the optimal path from current device location towards the destination through given waypoints, which is handyfor couriers. According to the requirements user(courier) must be able to scan QR code which will contain a name of the package and the coordinates of the place it should be delivered to. That information is encoded into QR code in the following format:
 
 Package name;Coordinates. Example: Package 1;53.114979, 18.015579
 
